@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>check point</title>
+    <link rel="stylesheet" href="check.css">
+</head>
+
+<body>
+    <div class="continer">
+        <input type="checkbox" id="mycheckbox">
+        <label for="mycheckbox">subscribe</label><br><br>
+
+        <!-- the radio button need to de in the same group to be select one only from many chose we do this by the name attribute -->
+
+        <input type="radio" id="visa" name="card">
+        <label for="visa">visa</label><br><br>
+
+        <input type="radio" id="mastercard" name="card">
+        <label for="mastercard">mastercard</label><br><br>
+
+        <input type="radio" id="paypal" name="card">
+        <label for="paypal">paypal</label><br><br>
+
+        <button id="confirmation">SUBMIT</button>
+
+        <P id="subsctibtion"></P>
+        <P id="cardchose"></P>
+    </div>
+
+    <script src="check.js"></script>
+</body>
+
+</html>

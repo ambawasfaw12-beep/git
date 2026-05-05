@@ -1,0 +1,15 @@
+.continer{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: large;
+    font-weight: 900;
+}
+#confirmation{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    padding: 0.5em 2em;
+    font-weight: 900;
+    background-color: hsl(68, 73%, 59%);
+    color: rgb(228, 74, 8);
+    border: none;
+    border-radius: 10px;
+}
